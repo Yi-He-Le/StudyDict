@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "studydict",
+  "version": "1.0.0",
+  "description": "轻词典 - 复刻有道词典核心业务的鸿蒙应用（《鸿蒙应用开发》期末大作业）",
+  "main": "",
+  "author": "何佳乐",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {}
+}

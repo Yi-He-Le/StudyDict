@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "轻词典主模块：查词、生词本、翻译、复习"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "轻词典主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "轻词典"
+    },
+    {
+      "name": "ReviewAbility_desc",
+      "value": "单词复习中心（独立 UIAbility）"
+    },
+    {
+      "name": "ReviewAbility_label",
+      "value": "复习中心"
+    }
+  ]
+}

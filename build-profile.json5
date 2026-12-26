@@ -1,0 +1,49 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\DELL\\.ohos\\config\\default_StudyDict_-wsRd0gvPzlTEF855wngsKctLMCKeVY53cLXni1ZBYQ=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001AF737595F2154BDE7C27B04F5BE5E7FC43245036B57A6E0F5F866C57011DDF4ACC45C0C884E88",
+          "profile": "C:\\Users\\DELL\\.ohos\\config\\default_StudyDict_-wsRd0gvPzlTEF855wngsKctLMCKeVY53cLXni1ZBYQ=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\DELL\\.ohos\\config\\default_StudyDict_-wsRd0gvPzlTEF855wngsKctLMCKeVY53cLXni1ZBYQ=.p12",
+          "storePassword": "0000001A0E19355A7E8979BABAC616D73C828BD54A21D319986E589EE4F29749B239A09855D81F390F98"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>网络释义 · 词根词缀速查</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #F4F7FB; color: #1B1F27; padding: 12px 14px 28px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #2F6BFF, #7A5AF8);
+      border-radius: 16px; padding: 18px; color: #fff;
+    }
+    .hero h1 { font-size: 18px; font-weight: 700; }
+    .hero p { font-size: 11px; opacity: .85; margin-top: 6px; line-height: 1.6; }
+    .card {
+      background: #fff; border-radius: 14px; padding: 14px; margin-top: 12px;
+      box-shadow: 0 2px 10px rgba(31, 58, 120, .06);
+    }
+    .card h2 { font-size: 14px; margin-bottom: 10px; }
+    .subtle { font-size: 11px; color: #6B7280; line-height: 1.7; }
+    .word-card { display: none; }
+    .word-card.show { display: block; }
+    .word-title { display: flex; align-items: baseline; gap: 8px; }
+    .word-title .w { font-size: 24px; font-weight: 700; }
+    .word-title .p { font-size: 12px; color: #6B7280; }
+    .pill {
+      display: inline-block; font-size: 10px; color: #2F6BFF; background: #EAF0FF;
+      border-radius: 6px; padding: 3px 7px; margin-right: 6px; margin-top: 8px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid #EEF2F8; }
+    th { color: #6B7280; font-weight: 500; font-size: 11px; }
+    .tip { font-size: 11px; color: #6B7280; margin-top: 10px; line-height: 1.7; }
+    .footer { text-align: center; font-size: 10px; color: #B0B7C3; margin-top: 16px; }
+    .row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #F1F4FA; font-size: 12px; }
+    .row span:last-child { color: #6B7280; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>网络释义 · 词根词缀速查</h1>
+    <p>本页面由 Web 组件加载本地 HTML 资源，App 会把当前查询的单词注入页面，用于展示词根词缀与搭配扩展。</p>
+  </div>
+
+  <div class="card word-card" id="wordCard">
+    <div class="word-title">
+      <span class="w" id="curWord">word</span>
+      <span class="p" id="curPhonetic"></span>
+    </div>
+    <div id="curTrans" style="font-size:13px;margin-top:8px;color:#1B1F27;"></div>
+    <div id="curTags"></div>
+    <div class="tip" id="curTip"></div>
+  </div>
+
+  <div class="card">
+    <h2>高频词根</h2>
+    <table>
+      <tr><th>词根</th><th>含义</th><th>例词</th></tr>
+      <tr><td>spect</td><td>看</td><td>inspect / respect</td></tr>
+      <tr><td>port</td><td>搬运</td><td>transport / export</td></tr>
+      <tr><td>dict</td><td>说</td><td>dictionary / predict</td></tr>
+      <tr><td>tract</td><td>拉、拽</td><td>attract / abstract</td></tr>
+      <tr><td>fer</td><td>带来</td><td>transfer / prefer</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>常用前缀 / 后缀</h2>
+    <div class="row"><span>ab-</span><span>离开、偏离（abandon 放弃）</span></div>
+    <div class="row"><span>ad-</span><span>朝向、加强（adapt 适应）</span></div>
+    <div class="row"><span>con-</span><span>共同、一起（concentrate 集中）</span></div>
+    <div class="row"><span>-able</span><span>能够…的（adequate 足够的）</span></div>
+    <div class="row"><span>-ate</span><span>动词后缀（generate 产生）</span></div>
+  </div>
+
+  <div class="card">
+    <h2>记忆建议</h2>
+    <p class="subtle">
+      1. 先拆词根词缀，再记整体含义；<br />
+      2. 每词配一个自己造的句子，效果优于抄写；<br />
+      3. 用「间隔重复」复习：第 1、2、4、7、15 天各回顾一次；<br />
+      4. 在《轻词典》里把难词加入生词本，用复习中心卡片翻转自测。
+    </p>
+  </div>
+
+  <div class="footer">本页面为课程项目自建学习资料，非商业词库内容</div>
+
+  <script>
+    // 仅用于演示：由 App 通过 runJavaScript 调用
+    var DEMO = {
+      abandon: { trans: 'v. 放弃；抛弃；遗弃', phonetic: '/əˈbændən/', tags: ['CET4', '高频'], tip: 'ab-（离开）+ band（束缚）→ 解除束缚 → 放弃' },
+      abstract: { trans: 'adj. 抽象的；n. 摘要', phonetic: '/ˈæbstrækt/', tags: ['CET4', '考研'], tip: 'abs-（离开）+ tract（拉）→ 从具体中抽离 → 抽象的' },
+      efficient: { trans: 'adj. 高效的；有效率的', phonetic: '/ɪˈfɪʃnt/', tags: ['CET4', '高频'], tip: 'ef-（出）+ fic（做）+ -ient → 做得出结果 → 高效的' },
+      harmony: { trans: 'n. 和谐；融洽；和声', phonetic: '/ˈhɑːməni/', tags: ['CET4'], tip: 'harmon（连接）+ -y → 各部分连接协调 → 和谐' }
+    };
+
+    function renderWord(word) {
+      if (!word) { return; }
+      var key = String(word).toLowerCase();
+      var info = DEMO[key] || { trans: '该词条暂无扩展词根解析，可返回词典查看详细释义。', phonetic: '', tags: ['扩展'], tip: '建议结合例句与词根拆解记忆。' };
+      var card = document.getElementById('wordCard');
+      document.getElementById('curWord').textContent = key;
+      document.getElementById('curPhonetic').textContent = info.phonetic;
+      document.getElementById('curTrans').textContent = info.trans;
+      var tagHtml = '';
+      for (var i = 0; i < info.tags.length; i++) {
+        tagHtml += '<span class="pill">' + info.tags[i] + '</span>';
+      }
+      document.getElementById('curTags').innerHTML = tagHtml;
+      document.getElementById('curTip').textContent = '词根拆解：' + info.tip;
+      card.className = 'card word-card show';
+      card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+</body>
+</html>

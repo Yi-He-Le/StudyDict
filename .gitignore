@@ -1,0 +1,14 @@
+/node_modules
+/oh_modules
+/.preview
+/.idea
+/build
+/**/build
+/.hvigor
+local.properties
+
+# 本地构建日志与预览产物
+build.log
+*.log
+/.preview
+entry/.preview
